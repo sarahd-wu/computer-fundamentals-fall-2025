@@ -17,4 +17,6 @@ if user_num == computer_num:
 else:
     answer = False
 print(answer)
+
+print("1")
     
